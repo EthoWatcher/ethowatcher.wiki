@@ -1,6 +1,14 @@
 # Introduction
 The Ethowatcher OS allow the classical behavioral analysis also to extract kinematic and morphological descriptors (ie. tracking). The way the program organizes the data resulting from the study makes it possible to perform a series of analyzes that are already discussed in the state of the art but are not found in practice by other programs of the same genre (eg, concordance analysis, sequential analysis). In addition, the organization of the data will allow the use of artificial intelligence algorithms.
 
+
+## Don't Know where to start?
+- [Install and download the software](https://github.com/EthoWatcher/ethowatcher/wiki/Install-EthoWatcher-OS)
+- [Create a user and register some vídeos](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools)
+
+
+
+
 # Tools developed
 The Ethowatcher OS modules were divided into the preparation tools for behavioral transcription, kinematic and morphological behavioral transcription (TCCM) and categorical behavioral transcription (TCC) and Transcript Analysis tools
 
