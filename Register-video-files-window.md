@@ -1,12 +1,30 @@
 # Register video files window
+In this section you will use to register the videos files from the animal behavior experiment. The video registration setting are usseful to tracking and etghography modules.
 
-Janela usada para registrar parâmetros importantes, dos vídeos, para o procedimento de rastreamento e etografia. 
 
 ## Video file info
 
 Tab used to load and check video infos.
+![image](https://user-images.githubusercontent.com/9295313/201180027-1e77638f-e6a9-4ec1-9606-142f4dd780a7.png)
 
-![](https://i.imgur.com/i82btA4_d.webp?maxwidth=760&fidelity=grand)
+## Spooky
+![image](https://user-images.githubusercontent.com/9295313/201180607-8bf6b506-5420-4886-9c20-2231eb16d5d6.png)
+
+The codec used to open the video file may be the problem. Try downloading and installing the XVID codec  (www.xvid.org/download ) and then try to open again. If even then it don´t works, try the following:  1 – Open your video file in the software Virtualdub (http://www.virtualdub.org/), in the File>Open video file 2 – Go to Video> Compression, and select XVID Mpeg 4 codec 3 –Go to File > Save as AVI, save you video file with a different name. Try opening this new file with the EthoWatcher, and tell me if it is working (or not), ok? 
+
+If even that didn't work open Issue, we may have a custom tool, in python, to set your video in a correct format. 
+
+
+# CALIBRATING a video for REGISTRATION 
+
+![image](https://user-images.githubusercontent.com/9295313/201181336-b92b8973-6314-417b-aecf-a7d925b70946.png)
+
+## Setting background color visualization
+
+![image](https://user-images.githubusercontent.com/9295313/201182282-fd690b71-e45b-4c3e-a212-f329f36dfad8.png)
+
+## Controls for video exhibition
+![image](https://user-images.githubusercontent.com/9295313/201184074-ae6f56b5-5c03-4442-9bde-bfb996944209.png)
 
 
 ### Step 1 - Load video button
