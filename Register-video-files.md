@@ -27,49 +27,61 @@ If even that didn't work open Issue, we may have a custom tool, in python, to se
 ![image](https://user-images.githubusercontent.com/9295313/201184074-ae6f56b5-5c03-4442-9bde-bfb996944209.png)
 
 
-### Step 1 - Load video button
 
-Click here to open a video file to register. Maintain all the video files of an experiment or project grouped in a single folder, to facilitate its location .
+# Setup scale
 
-
-### Step 2 - Video file name, video file path, height(px), width(px), frames per second (FPS) fields
-
-Check the information or metadata of the selected video file in these fields.  
-
-### Step 3 -IMPORTANT: Select modules for video file processing 
-
-If you will use this video **only for ethographic transcriptions** using your registered  behavioral catalog, go to step 4. 
-If you want to use this video file with 1) the tracking and morphologic/kinematic attribute extraction algorithms, and or the procedures for blinding the observer to video ID (both in the file name and for identifiers within the video frames (like claquettes of filmed ID), then select the appropriated box here.
+![image](https://user-images.githubusercontent.com/9295313/201535736-91dcc010-85bb-4cb4-a74c-a1fb40d3eec5.png)
 
 
-### Step 4- Next Step button
+# Noise treatment I: The Mobile Virutal Camera
 
-Click here to procced to the CALIBRATION session.
+![image](https://user-images.githubusercontent.com/9295313/201537728-a91784a5-a109-44e4-b36e-49009b1d9af8.png)
 
+## Note
 
-## Calibration session
+The mobile virtual camera limits the image processing only to the area selected by the established rectangle, the position of the rectangle is adjusted according to the movement of the animal's centroid, so it is important to correctly position the rectangle on top of the animal.
 
-Calibrating a video file for REGISTRATION 
-
-![](https://i.imgur.com/28dwarx_d.webp?maxwidth=760&fidelity=grand)
-
-
-### Step 1  - Selecting frames to hide from the observer
+## Warning!!!!
 
 
-### Step 2 - Defining the extraction patterns of the animal to be tracked
+![image](https://user-images.githubusercontent.com/9295313/201537826-9b5eb3a7-5274-4030-a6ae-11ee9ca8221c.png)
 
-Defining the extraction patterns of the animal to be tracked:
-- Subtraction threshold and 
-- Erosion
+# Noise treatment II: The intrinsic noise
 
-### Step 3 and 4 
-Defining the first and last frames to be shown to the observer and analyzed by the tracking algorithms 
+An apparently immobile object in a video sequence can be perceived as exhibiting subtle movements by tracking algorithms. This is due to a sum of footage artifacts, tiny fluctuations in lighting, etc., which cause color fluctuations in the animal's edge pixels. This ends up changing the object's centroid, and it adds up to be detected as movement along the video. This motion artifact can be alleviated by the "Intrinsic noise" tool, which will use a certain "noise" value as a threshold to distinguish it from "real" motion. 
 
 
+To estimate this threshold, we suggest:
+
+- 1) film the experimental setup, containing an immobile object and similar in size and shape to the animals that will be studied (an anesthetized animal, a Styrofoam ball). This footage must use the same camera and be of the same duration and environmental conditions of the real experiments. 
+
+- 2) Using the tracking procedures of the, determine the mean and the confidence interval (or else the standard deviation) of the total distance traveled by the object (which was stationary) between two frames during the entire movie. 
+Sum the confidence interval (or the standard deviation) to the average of the displacements per frame.
 
 
+![image](https://user-images.githubusercontent.com/9295313/201537937-3d57a210-6051-46ad-91f4-2d6a3fe6fb11.png)
 
+
+### When you find this information
+
+![image](https://user-images.githubusercontent.com/9295313/201538004-4f0eb430-8286-4763-9394-7421738f81ae.png)
+
+# Setting the Areas of Interest
+
+![image](https://user-images.githubusercontent.com/9295313/201538106-6bad5a9c-baf1-4d50-8e7a-623c0dfcdef1.png)
+
+
+## Warning!!
+
+If the mobile camera algorithm has been selected, an undesired effect may occur if 1) the initial frame of the analysis is with the animal outside the mobile camera area and the selected area, causing the animal to never be located.
+
+
+# Identification
+
+Indicate here some information on the experiment, session, etc., that will appear in the ethographic and tracking reports
+
+After entering all the desired information , SAVE video register in the folder containing you video files. 
+![image](https://user-images.githubusercontent.com/9295313/201538222-ce45f2ac-2373-4d54-88c0-a17bebc60caa.png)
 
 
 
