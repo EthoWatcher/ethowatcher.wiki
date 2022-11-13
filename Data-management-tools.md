@@ -52,7 +52,7 @@ If you will use your video to get categorical transcriptions (e.g., behavioral c
 
 ## Register video files
 
-Register your video files here. During this process you will be asked to define several aspects of the ethography and tracking that will define how the EthoW-OS will deal with you video file: only Registered Video Files will be processed by the EthoW-OS . (more details in the “REGISTER VIDEO FILES” window)
+Register your video files here. During this process you will be asked to define several aspects of the ethography and tracking that will define how the EthoW-OS will deal with you video file: only Registered Video Files will be processed by the EthoW-OS . [(more details in the “REGISTER VIDEO FILES” window)](https://github.com/EthoWatcher/ethowatcher/wiki/Register-video-files)
 
 ![image](https://user-images.githubusercontent.com/9295313/201178398-38932f4f-bf95-4a19-9e9f-0ef9a1d31aa7.png)
 
