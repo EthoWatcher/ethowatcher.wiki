@@ -47,8 +47,41 @@ Clique no botão “Press play to start” para começar a transcrição
 
 Clique no botão com o nome da categoria para começar a marcar os quadros com ela. O botão com o nome da categoria em laranja é a que está marcando os quadros, em verde são as que podem ser selecionadas. Clique em “Delete the last entry” para deletar a ultima categoria marcada, caso seja necessário. Va para “Area of interest” caso deseje mudar a área de interesse desenhada na imagem. Para controlar os descritores desenhados na imagem va para “Tracking tab”. Ao fim da etografia vá para “Select a ethnographic report file” aba to save the results of ethography. 
 
-![image](https://user-images.githubusercontent.com/9295313/201538611-24a5fbed-5fd2-4848-ab87-d94cc107d37b.png)
+![image](https://user-images.githubusercontent.com/9295313/201539300-8e19b6eb-dd73-4e8f-9493-87b90c5e09df.png)
 
 Note: Os atalhos registrados na construção do cadastro do catalogo podem ser usados para alternar entre as categorias durante a etografia.
+
+# The Tracking Tab
+
+## Areas of interest
+
+Select the are of interesse que será desenhada na imagem durante a etografia, as variaveis cinematicas e morfologócias extraidas da area seleciona também serão desenhadas (veja Tracking tab, para selecionar os descritores que serão desenhados) caso tenha sido realizado o rastramento . Ao fim da inspeção do rastreamento vá para a “Select a ethnographic report file” to save the results of tracking. 
+
+## Drawing the descriptors
+
+Check the:
+A)”Center of mass” to draw centroide do animal no eixo X e Y  (px), representado por um ponto verde; 
+b) “Height and width of the object“ to draw o comprimento do animal e Largura do animal (cm) representada por uma linha amarela (ou azul, caso seja também o ângulo do animal); 
+c) “Rectangle with superimpose the object” to draw a área do animal ( mm^2), representada por um retângulo roxo;
+d) “Angle of main object” to draw o Ângulo do animal em relação ao eixo X( graus), representado por uma linha azul; 
+
+![image](https://user-images.githubusercontent.com/9295313/201539471-c07aafe6-6ce8-415a-bc36-ef872a135b5e.png)
+
+
+
+# Select a ethographic report file
+
+## Ethography report
+
+In this area é possivel controlar as informações que serão escritas no relatório de etografia. Marque a caixa “Save the result also as the totals for each XX seconds”  para segmentar o relatório da etografia em segmentos de XX segundos, sendo que XX é o numero de segundos desejados e informado nesse campo. Marque a caixa “sequential analysis” para adicionar ao relatório a matriz de transição dos comportamentos da etografia registrada, clique no botão “Ploth the graph” para desenhar o gráfico dessa matriz. Ao fim, clique em “Save ethography report” para salvar o relatório de etografia em uma pasta do computador.
+
+Note: Caso deseja realizar a segmentação por tempo e análise sequencia da etografia posteriormente ao registro de etografia vá para a interface “Sequential analysis” ou “time segmentation”  na aba de “Data analysis tools”. 
+
+
+## Tracking report
+
+Clique no botão “Save tracking report” to save the tracking report ou no botão “Save tracking images” para salvar as images do rastreamento no computador, será produzido um relatório ou imagem para cada área de interesse demarcada.
+
+Note: Também é possivel utilizar o relatório de rastreamento e de etography para produzir um video contendo a segmentação de um ou mais comportamentos, para mais informações vá para “Build a category-specific vide file”, na aba “Database managements tools”.
 
 
