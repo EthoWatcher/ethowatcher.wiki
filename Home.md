@@ -3,7 +3,7 @@ The Ethowatcher OS allow the classical behavioral analysis also to extract kinem
 
 # You can donwload free the last version!!
 
-[Click here to go to the page the give instruction on how to install and download the software](https://github.com/EthoWatcher/ethowatcher/wiki/Install-EthoWatcher-OS). Every time you run the software you will need to accept the license, the [license are the GNU GPL-V3](https://github.com/EthoWatcher/ethowatcher/blob/master/LICENSE.md).
+[Click here to go to the page that provides instructions on how to install and download the software](https://github.com/EthoWatcher/ethowatcher/wiki/Install-EthoWatcher-OS). Every time you run the software you will need to accept the license, the [license are the GNU GPL-V3](https://github.com/EthoWatcher/ethowatcher/blob/master/LICENSE.md).
 
 ![image](https://user-images.githubusercontent.com/9295313/201515674-bf70b607-5aa9-4b1b-97b5-46cd2a0fae11.png)
 
@@ -16,12 +16,16 @@ As open source you can acess the code in this repository, any question, contribu
 
 # First step with the program.
 
-To use the program you will need a user ( [go here to instructions to create a user](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)), this file will be use to mark every file you make. After creating a user you will need to register a new behavioral catalog ([go here to instructions to create a Behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)). You will need to register yours experimental videos in EthoWatcher Os ([go here for more instruction of how to register a video](https://github.com/EthoWatcher/ethowatcher/wiki/Register-video-files-window)), because you will need to describe crucial information (e.x.g where you analise stars and end). You can register as many video as you want, but carrefull one time you register the video you will always need they to be in the same path in Windows. We recomend that you send your video files and EthoWatcher OS files to the C: root (Ex c://EthoWatcherOS//).
+To use the program you will need a user ( [go here to instructions to create a user](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)), this file will be use to mark every file you make. After creating a user you will need to register a new behavioral catalog ([go here to instructions to create a Behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)). You will need to register yours experimental videos in EthoWatcher Os ([go here for more instruction of how to register a video](https://github.com/EthoWatcher/ethowatcher/wiki/Register-video-files-window)), because you will need to describe crucial information (e.g where you analise stars and end). 
+
+## Carefull!
+You can register as many video as you want, but carrefull one time you register the video you will always need they to be in the same path in Windows. We recomend that you send your video files and EthoWatcher OS files to the "C:" path (e.x. C:\EthoWatcherOS). In this reposity organize your diferent data in folder, example below. 
+![image](https://user-images.githubusercontent.com/9295313/201521744-ec2f5c89-7642-4ecd-893d-6311002a08dc.png)
 
 
 # Recommended path: the blinded path.
 
-After register the experimental videos, you can create a list of videos that are related and blind to yourself they (go here for more information about the blinded path).
+After register the experimental videos, you can create a list of videos that are related and blind to yourself they ([go here for more information about the blinded path](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#video-management-tools)).
 
 # Second step: the human classificator.
 
@@ -39,9 +43,12 @@ To do that in a easy way, grab one video and re-do the classification. If you wa
 # The unusuals analysis.
 
 The tools of Kinematic and Morphological Transcription Analysis and of etography allow to perform analyzes that are important for the field of study that the program operates, but are rarely found. You can do this by:
-- Time segmentation of behavioral report. This module divides the Ethography report by a fixed period of time. For this report, the result of segmentation is given in frequency, latency and duration of each behavior for each time interval. 
 
-- Segmentation of the ethography and tracking report by behavior. The behavioral targeting can partition the ethography and tracking report from a catalog category. At the end of segmentation this algorithm generates a video with the frames found in the analysis and a report
+- Time segmentation of behavioral report ([go to time segmentation report](https://github.com/EthoWatcher/ethowatcher/wiki/The-analysis-of-the-unusual#time-segmentation)). This module divides the Ethography report by a fixed period of time. For this report, the result of segmentation is given in frequency, latency and duration of each behavior for each time interval. 
+
+- [Generate a transition matrix from behavioral recording](https://github.com/EthoWatcher/ethowatcher/wiki/The-analysis-of-the-unusual#time-segmentation)
+
+- Segmentation of the ethography and tracking report by behavior([go to build a category-specific video file](https://github.com/EthoWatcher/ethowatcher/wiki/The-analysis-of-the-unusual#build-a-category-specific-video-file)). The behavioral targeting can partition the ethography and tracking report from a catalog category. At the end of segmentation this algorithm generates a video with the frames found in the analysis.
 
 - Segmentation of the tracking king report by area. The area-segmentation algorithm separates the tracking result into different areas of interest previously recorded in the preparation tools.
 
