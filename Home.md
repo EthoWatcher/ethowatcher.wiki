@@ -1,5 +1,5 @@
 # Introduction
-The Ethowatcher OS allow the classical behavioral analysis also to extract kinematic and morphological descriptors (ie. tracking). The way the program organizes the data resulting from the study makes it possible to perform a series of analyzes that are already discussed in the state of the art but are not found in practice by other programs of the same genre (eg, concordance analysis, sequential analysis). In addition, the organization of the data will allow the use of artificial intelligence algorithms.
+The Ethowatcher OS allow for the classical behavioral analysis also to extract kinematic and morphological descriptors (ie. tracking). The way the program organizes the data resulting from the study makes it possible to perform a series of analyzes that are already discussed in the state of the art but are not found in practice by other programs of the same genre (eg, concordance analysis, sequential analysis). In addition, the organization of the data will allow the use of artificial intelligence algorithms.
 
 # You can donwload free the last version!!
 
@@ -8,8 +8,8 @@ The Ethowatcher OS allow the classical behavioral analysis also to extract kinem
 ![image](https://user-images.githubusercontent.com/9295313/201515674-bf70b607-5aa9-4b1b-97b5-46cd2a0fae11.png)
 
 
-## How to start contribute.
-As open source you can acess the code in this repository, any question, contributions (redation of pages, or fixes in the software) or funded a bug report to us opening a issue [report to us opening a issue](https://github.com/EthoWatcher/ethowatcher/issues).
+## How to start contributing.
+As open source you can access the code in this repository, any question, contributions (redaction of pages, or fixes in the software) or funded a bug report to us opening a issue [report to us opening a issue](https://github.com/EthoWatcher/ethowatcher/issues).
 
 ![image](https://user-images.githubusercontent.com/9295313/201516353-f71968b0-4bc7-404c-9a0d-e7b567ec41a1.png)
 
