@@ -1,7 +1,7 @@
 # Introduction
 The Ethowatcher OS allow for the classical behavioral analysis also to extract kinematic and morphological descriptors (ie. tracking). The way the program organizes the data resulting from the study makes it possible to perform a series of analyzes that are already discussed in the state of the art but are not found in practice by other programs of the same genre (eg, concordance analysis, sequential analysis). In addition, the organization of the data will allow the use of artificial intelligence algorithms.
 
-# You can donwload free the last version!!
+# You can donwload the last version FREE!!
 
 [Click here to go to the page that provides instructions on how to install and download the software](https://github.com/EthoWatcher/ethowatcher/wiki/Install-EthoWatcher-OS). Every time you run the software you will need to accept the license, the [license are the GNU GPL-V3](https://github.com/EthoWatcher/ethowatcher/blob/master/LICENSE.md).
 
@@ -14,12 +14,12 @@ As open source you can access the code in this repository, any question, contrib
 ![image](https://user-images.githubusercontent.com/9295313/201516353-f71968b0-4bc7-404c-9a0d-e7b567ec41a1.png)
 
 
-# First step with the program.
+# First steps.
 
 To use the program you will need a user ( [go here to instructions to create a user](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)), this file will be use to mark every file you make. After creating a user you will need to register a new behavioral catalog ([go here to instructions to create a Behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)). You will need to register yours experimental videos in EthoWatcher Os ([go here for more instruction of how to register a video](https://github.com/EthoWatcher/ethowatcher/wiki/Register-video-files-window)), because you will need to describe crucial information (e.g where you analise stars and end). 
 
-## Carefull!
-You can register as many video as you want, but carrefull one time you register the video you will always need they to be in the same path in Windows. We recomend that you send your video files and EthoWatcher OS files to the "C:" path (e.x. C:\EthoWatcherOS). In this reposity organize your diferent data in folder, example below. 
+## **A fantastic tip**:
+You can register as many videos as you want, but be careful: register the video and save them to the same path in Windows. We recommend that you send your video files and EthoWatcher OS files to the "C:" path (e.x. C:\EthoWatcherOS). In this repository organize your different data in folder, example below. 
 ![image](https://user-images.githubusercontent.com/9295313/201521744-ec2f5c89-7642-4ecd-893d-6311002a08dc.png)
 
 
