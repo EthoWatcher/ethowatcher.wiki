@@ -1,5 +1,5 @@
 # Introduction
-The Ethowatcher OS allow for the classical behavioral analysis also to extract kinematic and morphological descriptors (ie. tracking). The way the program organizes the data resulting from the study makes it possible to perform a series of analyzes that are already discussed in the state of the art but are not found in practice by other programs of the same genre (eg, concordance analysis, sequential analysis). In addition, the organization of the data will allow the use of artificial intelligence algorithms.
+The Ethowatcher OS allow for the classical behavioral categorical transcriptions (using a behavioral catalog) as well as to extract kinematic and morphological descriptors (i.e. tracking, frame-by-frame size, distance, angle and other attributes of the animal). The way the program organizes the data resulting from the study makes it possible to perform a series of analyzes that are already discussed in the state of the art but are not found in practice by other programs of the same genre (e.g., concordance analysis, sequential analysis). In addition, the organization of the data will allow the use of artificial intelligence algorithms.
 
 # You can donwload the last version FREE!!
 
