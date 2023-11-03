@@ -1,5 +1,8 @@
 # Introduction
-The Ethowatcher OS allow for the classical behavioral categorical transcriptions (using a behavioral catalog) as well as to extract kinematic and morphological descriptors (i.e. tracking, frame-by-frame size, distance, angle and other attributes of the animal). The way the program organizes the data resulting from the study makes it possible to perform a series of analyzes that are already discussed in the state of the art but are not found in practice by other programs of the same genre (e.g., concordance analysis, sequential analysis). In addition, the organization of the data will allow the use of artificial intelligence algorithms.
+The Ethowatcher OS offers the capability to conduct classical behavioral categorical transcriptions, employing a predefined behavioral catalog. Furthermore, it facilitates the extraction of kinematic and morphological descriptors, such as tracking data, frame-by-frame measurements of size, distance, angles, and other pertinent attributes of the observed animals. Also, has analytical methods including state of the art concordance analysis and sequential analysis approaches that have been discussed in the existing body of knowledge but are not commonly implemented in other software of a similar nature.
+
+Moreover, the structured data organization and open data format (XML, and tabular format with XLSX) within the Ethowatcher OS enable the application of artificial intelligence algorithms, enhancing the potential for advanced and data-driven insights. This distinctive feature sets Ethowatcher OS apart as a versatile and powerful tool for behavioral research and analysis. Its free to use, see below how to download and start using.
+
 
 # You can donwload the last version FREE!!
 
@@ -50,7 +53,7 @@ The tools of Kinematic and Morphological Transcription Analysis and of etography
 
 - Segmentation of the ethography and tracking report by behavior([go to build a category-specific video file](https://github.com/EthoWatcher/ethowatcher/wiki/The-analysis-of-the-unusual#build-a-category-specific-video-file)). The behavioral targeting can partition the ethography and tracking report from a catalog category. At the end of segmentation this algorithm generates a video with the frames found in the analysis.
 
-- Segmentation of the tracking king report by area. The area-segmentation algorithm separates the tracking result into different areas of interest previously recorded in the preparation tools.
+- Segmentation of the tracking report by area. The area-segmentation algorithm separates the tracking result into different areas of interest previously recorded in the preparation tools.
 
 
 
