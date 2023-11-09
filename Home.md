@@ -37,9 +37,12 @@ After register the files of your behavioral experiment (behavioral catalog, some
 
 # Recommended path: the man who knows your difficulties can go further.
 
-Using our system you can measure the reliability of your measuring (here you can find a paper about that, here you can free donwload this module, here you can see a video explain the module). More than just Hypotese test with randon parameters and withouy gain of knowlodge, you can try to find where are the reliability of you measured (without any rule of tumb or pre judge "god" or "bad" they are).
+By utilizing our system, you can assess the reliability of your measurements. For more information, [read this paper]. Additionally, you can [freely download the module ](https://github.com/EthoWatcher/ethowatcher/wiki/Realibility-tools#reliability-tools) and [watch a tutorial video in Portuguese](https://youtu.be/fo-zYIRSzPg).
 
-To do that in a easy way, grab one video and re-do the classification. If you want go using the blind man path, you can use the modules that blind your videos files again, took one of the video produced, in a random way, and classificate. Afetwards, you unblind and grab the repeated Ethography measure.
+This program facilitates the inference of measurement reliability through two repetitive measurements of the same registered video. Importantly, it allows you to assess reliability without depending on arbitrary rules or subjective judgments of "good" or "bad."
+
+To do that in an easy way, grab one video and produce two categorical classification. If you want to go using the blind man path, you can use the modules that blind your videos files again, take one of the videos produced, in a random way, and classificate. Afterwards, you unblind and grab the repeated Ethography measure.
+
 
 # Extracting kinematic and morphological behavioral transcription
 
