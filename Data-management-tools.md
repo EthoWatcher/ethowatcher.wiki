@@ -1,11 +1,11 @@
 # Database managements tools
 
 The Database Manegements tools has the interfaces to:
-- registering a new user, that will be used in reports to indentificate the experimenter.
-- opening the software for registered users, every time you start a new session you will need the identification.
-- registering a catalog of behavioral categories for transcription (ethography), used to mark behavior in the videos.
-- registering videos and preparing them for the categoric (ethographic) transcription, as well as for the extraction of morphologic and kinematic --variables from the animal’s image.
-- shuffle the video in a list to blind-to-condition the transcriptions.
+- [registering a new user](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#registration), that will be used in reports to indentificate the experimenter.
+- [opening the software for registered users](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#load-registered-user-button), every time you start a new session you will need the identification.
+- [registering a catalog of behavioral categories for transcription (ethography)](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/_edit#register-a-new-behavioral-catalog-button), used to mark behavior in the videos.
+- [registering videos and preparing them for the categoric (ethographic) transcription](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-video-files), as well as for the extraction of morphologic and kinematic --variables from the animal’s image.
+- [shuffle the video in a list](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#blinding-raters-to-video-files) to blind-to-condition the transcriptions.
 - created a video with single behaviors, useful to analyse behaviour categories. If you need more analytical tool to improve your behavior catalog, [go to Reliability module](https://github.com/EthoWatcher/Reliability).
 
 
