@@ -41,7 +41,24 @@ Set the seed used in the bootstrap data generator. This parameter is for result 
 
 ## Generate Report
 
-Click this button to run the agreement analysis routines for the uploaded ethography and produce a report with the results.
+Click this button to execute the agreement analysis routines for the uploaded ethography and generate a report with the results. The report includes a graphical output summarizing the findings (see figure below).
+
+The summary provides information on K (Cohen’s K), P (Prevalence), B (Bias), and the K-Kmax distance for the overall catalog and individual behavioral categories obtained by the Bootstrap algorithm. The average K values are represented by black vertical bars, and their respective confidence intervals by black horizontal bars. The Kmax averages are depicted with red vertical lines and their confidence intervals with red horizontal lines. The value 'd' represents Cohen's d between Kmax and K in standard deviations. (*) indicates that K and Kmax are significantly different (p<0.05; according to [1][2]).
+
+The grey rectangles in this graph indicate the K levels according to the benchmark of [3]: P indicates K<0 (poor agreement), S for K of 0.01-0.2 (slight agreement); F for K of 0.21-0.4 (fair agreement); M for K of 0.41-0.6 (moderate agreement); S for K of 0.61-0.80 (substantial agreement); A for K of 0.81-1 (almost perfect agreement).
+
+In the B graph, the average bias (or B) of the BS replicas values (black vertical bars) and their respective confidence intervals (black horizontal bars) are represented. In the P graph, the average prevalence (or P) of the BS replicas values (black vertical bars) and their respective confidence intervals (black horizontal bars) are represented.
+
+**References:**
+- [1] Austin PC, Hux JE. A brief note on overlapping confidence intervals. J Vasc Surg. 2002 Jul;36(1):194-5. doi: 10.1067/mva.2002.125015. PMID: 12096281
+- [2] Cumming, G. (2009). Inference by eye: Reading the overlap of independent confidence intervals. Statistics in medicine, 28(2), 205-220
+- [3] Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. biometrics, 159-174.
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/036f4bb9-ac38-46fa-9a96-07a5c7cc97c4)
+
+
+
+
 
 ## Video in portuguese
 Video explain how the tools works in portuguese:
