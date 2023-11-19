@@ -1,6 +1,6 @@
 Let's start the classification process.
 
-Perform tracking (extraction of kinematic and morphological variables) and/or transcription of animal behavior from a recorded video (more details in the “REGISTER VIDEOS FILES”), with a developed behavioral catalog (more details in “REGISTER A NEW BEHAVIORAL CATALOG”) ”).
+Perform tracking (extraction of kinematic and morphological variables) and/or transcription of animal behavior from a recorded video ([more details in the “REGISTER VIDEOS FILES”](https://github.com/EthoWatcher/ethowatcher/wiki/Register-video-files)), with a developed behavioral catalog ([more details in “REGISTER A NEW BEHAVIORAL CATALOG”](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-a-new-behavioral-cat)).
 
 To enter this processo go to: Ethograph and trackin tools and click in : "Video-based tracking and ethography" button.
 
@@ -22,66 +22,71 @@ Click on the “Categoric transcription (Ethography)” button to perform only t
 
 ## Step 3 – Behavioral catalog. 
 
-Clique no botão “Open behavioral catalog” to load o catalogo comportamental.
+Click the **"Open behavioral catalog"** button to load the behavioral catalog.
 
-Note: Essa opção só aparecerá caso tenha clicado na Ethography ou “ Ethography and Tracking”, no step 2. 
+**Note:** This option will only appear if you have clicked on Ethography or "Ethography and Tracking" in step 2.
 
 ## Step 4 – Behavioral record syntax. 
 
-Selecione a sintaxe usada na etografia, marque a caixa: 1) auto-exclusive events, apenas um comportamento do catalogo pode ser registrado por vez; 2) Overlapping/Nested events, mais de uma categoria comportamental pode ser regristrada por quadro. 
+Select the syntax used in ethography by checking the box:
+1. Auto-exclusive events: Only one behavior from the catalog can be recorded at a time.
+2. Overlapping/Nested events: More than one behavioral category can be recorded per frame.
 
-Note: Os módulos de segmentação por tempo, por comportamento e de analise de reability funcionam com a syntax auto-exclusive. Essa opção só aparecerá caso tenha clicado na Ethography ou “ Ethography and Tracking”, no step 2. 
+**Note:** The time segmentation, behavior segmentation, and reliability analysis modules work with the auto-exclusive syntax. This option will only appear if you have clicked on Ethography or "Ethography and Tracking" in step 2.
 
 ## Status tracking image
 
-Espere o modulo de rastreamento estrair as variavies cinemáticas e morfológicas de todas as imagens, chegando assim em 100%.
+Wait for the tracking module to extract the kinematic and morphological variables from all images, reaching 100%.
 
-Note: Essa opção só aparecerá caso tenha clicado no botão de “Tracking” ou “ Ethography and Tracking”, no step 2. 
+**Note:** This option will only appear if you have clicked on the "Tracking" or "Ethography and Tracking" button in step 2.
 
 ## Step 5 - Press play to start
 
-Clique no botão “Press play to start” para começar a transcrição
+Click the **"Press play to start"** button to begin transcription.
 
 
 # Ethography tab
 
-Clique no botão com o nome da categoria para começar a marcar os quadros com ela. O botão com o nome da categoria em laranja é a que está marcando os quadros, em verde são as que podem ser selecionadas. Clique em “Delete the last entry” para deletar a ultima categoria marcada, caso seja necessário. Va para “Area of interest” caso deseje mudar a área de interesse desenhada na imagem. Para controlar os descritores desenhados na imagem va para “Tracking tab”. Ao fim da etografia vá para “Select a ethnographic report file” aba to save the results of ethography. 
+Click the button with the category name to begin marking frames with it. The button with the category name in orange is the one currently marking frames, while those in green are available for selection. Click **"Delete the last entry"** to delete the last marked category if needed. Go to the **"Area of interest"** section if you wish to change the drawn area of interest in the image. To control the descriptors drawn on the image, navigate to the **"Tracking"** tab. At the end of ethography, go to the **"Select an ethnographic report file"** tab to save the results of ethography.
 
 ![image](https://user-images.githubusercontent.com/9295313/201539300-8e19b6eb-dd73-4e8f-9493-87b90c5e09df.png)
 
-Note: Os atalhos registrados na construção do cadastro do catalogo podem ser usados para alternar entre as categorias durante a etografia.
+**Note:** The shortcuts recorded in building the catalog can be used to switch between categories during ethography.
 
 # The Tracking Tab
 
 ## Areas of interest
 
-Select the are of interesse que será desenhada na imagem durante a etografia, as variaveis cinematicas e morfologócias extraidas da area seleciona também serão desenhadas (veja Tracking tab, para selecionar os descritores que serão desenhados) caso tenha sido realizado o rastramento . Ao fim da inspeção do rastreamento vá para a “Select a ethnographic report file” to save the results of tracking. 
+Select the **area of interest** that will be drawn on the image during ethography. The kinematic and morphological variables extracted from the selected area will also be drawn (see the **Tracking tab** to select the descriptors to be drawn) if tracking has been performed. At the end of the tracking inspection, go to **"Select an ethnographic report file"** to save the results of tracking.
+
 
 ## Drawing the descriptors
 
-Check the:
-A)”Center of mass” to draw centroide do animal no eixo X e Y  (px), representado por um ponto verde; 
-b) “Height and width of the object“ to draw o comprimento do animal e Largura do animal (cm) representada por uma linha amarela (ou azul, caso seja também o ângulo do animal); 
-c) “Rectangle with superimpose the object” to draw a área do animal ( mm^2), representada por um retângulo roxo;
-d) “Angle of main object” to draw o Ângulo do animal em relação ao eixo X( graus), representado por uma linha azul; 
+Check the following options:
+
+- **"Center of mass"**: Draws the animal's centroid on the X and Y axes (px), represented by a green point.
+- **"Length and width of the animal"**: Draws the longest and shortest lines that describe the animal (mm), represented by a yellow line.
+- **"Rectangle with superimpose the object"**: Draws the area of the animal (mm²), represented by a purple rectangle.
+- **"Angle of main object"**: Draws the angle of the animal in relation to the X axis (degrees), represented by a blue line.
 
 ![image](https://user-images.githubusercontent.com/9295313/201539471-c07aafe6-6ce8-415a-bc36-ef872a135b5e.png)
-
 
 
 # Select a ethographic report file
 
 ## Ethography report
 
-In this area é possivel controlar as informações que serão escritas no relatório de etografia. Marque a caixa “Save the result also as the totals for each XX seconds”  para segmentar o relatório da etografia em segmentos de XX segundos, sendo que XX é o numero de segundos desejados e informado nesse campo. Marque a caixa “sequential analysis” para adicionar ao relatório a matriz de transição dos comportamentos da etografia registrada, clique no botão “Ploth the graph” para desenhar o gráfico dessa matriz. Ao fim, clique em “Save ethography report” para salvar o relatório de etografia em uma pasta do computador.
+In this area, you can control the information that will be written in the ethography report. Check the box **"Save the result also as the totals for each XX seconds"** to segment the ethography report into segments of XX seconds, where XX is the desired and specified number of seconds in this field. Check the box **"Sequential analysis"** to add the transition matrix of the registered ethography behaviors to the report. Click the **"Plot the graph"** button to draw the graph of this matrix. Finally, click on **"Save ethography report"** to save the ethography report to a folder on your computer.
 
-Note: Caso deseja realizar a segmentação por tempo e análise sequencia da etografia posteriormente ao registro de etografia vá para a interface “Sequential analysis” ou “time segmentation”  na aba de “Data analysis tools”. 
+**Note:** If you wish to perform time segmentation and sequential analysis of ethography after recording, go to the **"Sequential analysis"** or **"Time segmentation"** interface in the **"Data analysis tools"** tab.
+
 
 
 ## Tracking report
 
-Clique no botão “Save tracking report” to save the tracking report ou no botão “Save tracking images” para salvar as images do rastreamento no computador, será produzido um relatório ou imagem para cada área de interesse demarcada.
+Click the **"Save tracking report"** button to save the tracking report or the **"Save tracking images"** button to save the tracking images on your computer. A report or image will be produced for each demarcated area of interest.
 
-Note: Também é possivel utilizar o relatório de rastreamento e de etography para produzir um video contendo a segmentação de um ou mais comportamentos, para mais informações vá para “Build a category-specific vide file”, na aba “Database managements tools”.
+**Note:** It is also possible to use the tracking and ethography reports to produce a video containing the segmentation of one or more behaviors. For more information, go to **"Build a category-specific video file"** in the **"Database management tools"** tab.
+
 
 
