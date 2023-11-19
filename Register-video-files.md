@@ -1,5 +1,5 @@
 # Register video files window
-In this section you will use to register the videos files from the animal behavior experiment. The video registration setting are usseful to tracking and etghography modules.
+This section provides a tutorial on registering video files for the animal behavior experiment. The video registration settings are essential for the tracking and ethography modules.
 
 
 ## Video file info
@@ -10,9 +10,17 @@ Tab used to load and check video infos.
 ## Spooky
 ![image](https://user-images.githubusercontent.com/9295313/201180607-8bf6b506-5420-4886-9c20-2231eb16d5d6.png)
 
-The codec used to open the video file may be the problem. Try downloading and installing the XVID codec  (www.xvid.org/download ) and then try to open again. If even then it don´t works, try the following:  1 – Open your video file in the software Virtualdub (http://www.virtualdub.org/), in the File>Open video file 2 – Go to Video> Compression, and select XVID Mpeg 4 codec 3 –Go to File > Save as AVI, save you video file with a different name. Try opening this new file with the EthoWatcher, and tell me if it is working (or not), ok? 
 
-If even that didn't work open Issue, we may have a custom tool, in python, to set your video in a correct format. 
+If you encounter issues opening the video file, it may be due to the codec used. Please try resolving this by downloading and installing the XVID codec from [www.xvid.org/download](www.xvid.org/download). After installation, attempt to open the file again.
+
+If the issue persists, follow these steps:
+
+1. Open your video file using the software [VirtualDub](http://www.virtualdub.org/) by navigating to File > Open video file.
+2. Go to Video > Compression and select the XVID Mpeg 4 codec.
+3. Proceed to File > Save as AVI, and save the video file with a different name.
+
+Try opening this newly saved file with EthoWatcher and let me know if it resolves the issue. If the problem persists, please open an issue. We may have a custom Python tool available to help you set your video in the correct format.
+
 
 
 # CALIBRATING a video for REGISTRATION 
