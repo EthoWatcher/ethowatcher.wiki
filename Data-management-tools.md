@@ -85,7 +85,7 @@ Process the list produced above for blind-to-condition transcription, hiding the
 ![image](https://user-images.githubusercontent.com/9295313/201179101-037d4e1e-01c0-47fe-996c-972d8be6ef8b.png)
 
 ### Step 1
-Click in “Open list video” to load a list of experiment videos that will be blinded to observers. To create a list of experiment videos go to ‘Preparing a video file list for “blinding” procedures’.
+Click in “Open list video” to load a list of experiment videos that will be blinded to observers. To create a list of experiment videos go to [‘Preparing a video file list for “blinding” procedures’](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#build-a-video-file-list-to-blind).
 
 ### Step 2
 Click in “Set a destination folder for the “blinded” file list” to set a folder that will be the destination of the “blinded” video file.
