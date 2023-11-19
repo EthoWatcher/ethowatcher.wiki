@@ -2,7 +2,11 @@
 
 In this section, we present algorithms for calculating Cohen’s K and associated measures (Kmax, Prevalence or P, and Bias or B) of behavioral ratings. These tools are designed to estimate and evaluate inter- and intra-observer (HO) reliability. The software employs the bootstrap technique to infer these parameters to the population and calculate 95% confidence intervals for the metrics. The development of this tools was moved to another repositorie ([go download the most updated Reliability tool](https://github.com/EthoWatcher/Reliability)).
 
-![The reliability tool](https://github.com/EthoWatcher/Reliability/blob/master/realiability_tool_module_1.png)
+You can choose to use ethographies made in EthoWatcher OS (select the tab **"Create agreement matrix using ethography files"**) or manually insert the data of the agreement matrix (select the tab **"Enter data externally generated agreement matrix"**). 
+
+
+# Create agreement matrix using ethography files tab
+![The reliability tool](https://github.com/EthoWatcher/ethowatcher/assets/9295313/1da58d8c-9042-4b84-b4a2-13b627acb8c0)
 
 ## Load Ethography Button
 
@@ -58,9 +62,22 @@ In the B graph, the average bias (or B) of the BS replicas values (black vertica
 
 
 
-
-
 ## Video in portuguese
 Video explain how the tools works in portuguese:
 
 [![image](https://user-images.githubusercontent.com/9295313/201522626-c199e29b-b4a3-445a-80a1-79e1b417e9d6.png)](https://www.youtube.com/watch?v=fo-zYIRSzPg&ab_channel=SimplificandoTech)
+
+# Enter data externally generated agreement matrix
+To manually insert data, follow these steps:
+
+1. Insert the category names in the **"Enter Category name"** field. For each category, click **"Add new category."**
+
+   ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/1e093b8c-70a7-40e5-a056-c02d2f74d9d2)
+
+2. Once you have entered all category names, click on **"Enter Values of the Agreement Matrix Table."**
+
+3. Update the agreement matrix with the values. When finished, click the **"Edit Agreement Matrix Values"** button.
+
+4. Use the bootstrap parameters as described in the previous sections.
+
+This process allows you to manually input the agreement matrix data for further analysis.
