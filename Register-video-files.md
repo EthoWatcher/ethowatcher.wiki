@@ -56,15 +56,15 @@ The mobile virtual camera limits the image processing only to the area selected 
 
 # Noise treatment II: The intrinsic noise
 
-An apparently immobile object in a video sequence can be perceived as exhibiting subtle movements by tracking algorithms. This is due to a sum of footage artifacts, tiny fluctuations in lighting, etc., which cause color fluctuations in the animal's edge pixels. This ends up changing the object's centroid, and it adds up to be detected as movement along the video. This motion artifact can be alleviated by the "Intrinsic noise" tool, which will use a certain "noise" value as a threshold to distinguish it from "real" motion. 
+An apparently immobile object in a video sequence can be perceived as exhibiting subtle movements by tracking algorithms. This phenomenon arises from a combination of footage artifacts and minor fluctuations in lighting, causing color variations in the animal's edge pixels. Consequently, this alters the object's centroid and accumulates as detected movement in the video. To address this motion artifact, the "Intrinsic noise" tool is available, utilizing a specified "noise" value as a threshold to distinguish it from "real" motion.
+
+To estimate this threshold, we recommend the following steps:
+
+- 1) Capture footage of the experimental setup, featuring an immobile object similar in size and shape to the animals under study (e.g., an anesthetized animal or a Styrofoam ball). Ensure that this footage uses the same camera and shares the duration and environmental conditions of the real experiments.
+
+- 2) Utilize the tracking procedures to determine the mean and the confidence interval (or alternatively, the standard deviation) of the total distance traveled by the stationary object between two frames throughout the entire video. Input this value in the intrinsic noise field
 
 
-To estimate this threshold, we suggest:
-
-- 1) film the experimental setup, containing an immobile object and similar in size and shape to the animals that will be studied (an anesthetized animal, a Styrofoam ball). This footage must use the same camera and be of the same duration and environmental conditions of the real experiments. 
-
-- 2) Using the tracking procedures of the, determine the mean and the confidence interval (or else the standard deviation) of the total distance traveled by the object (which was stationary) between two frames during the entire movie. 
-Sum the confidence interval (or the standard deviation) to the average of the displacements per frame.
 
 
 ![image](https://user-images.githubusercontent.com/9295313/201537937-3d57a210-6051-46ad-91f4-2d6a3fe6fb11.png)
