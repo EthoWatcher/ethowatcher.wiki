@@ -1,10 +1,19 @@
-Unusual analyses.
+The EthoWatcher OS has implemented three unusual analyses, namely **Transitional matrix**, **Time segmentation**, and build a **category-specific video segmentation**. These features provide additional functionalities for a comprehensive analysis of behavioral data.
 
 
 # Transition matrix 
+To generate a Transition Matrix, start by clicking on **"Select an Ethographic Report File"**. In case you don't have an ethographic report, please refer to [the tutorial to generate data](https://github.com/EthoWatcher/ethowatcher/wiki/Video-based-tracking-and-ethography). Upon successful selection, a matrix will be displayed in the Transitional Matrix widget.
+
 ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/7e0f3234-713b-4b6a-9c43-a30b8f5c73e1)
 
+After generating the Transition Matrix, you have the option to create a Kinematic Graph as an additional step. If you only want the graph, you can skip to the Save button and save the results in tabular format.
+
+# Kinematic Graph
+To generate the graph, click on **"Show a Kinematic Graph for the Transition Matrix Above"**. This action will open an interface to create the graph.
+
 ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/2f2d9ed0-f48f-4f34-bad0-11053650a2ed)
+
+First, go to the top-left corner of the interface (A) in the figure above; there, you'll find all the behavioral categories represented as black circles. Click and drag each of them to the desired position (B) in the figure below. After positioning all the circles, click **"Plot Transitions,"** and red arrows will appear, connecting the black circles (C) in the figure below. During this step, it's still possible to rearrange the circle positions. When you finish positioning the black circles, click on the **"Save"** button to save the graph as a PNG image. After completing this step, click to close the graphical interface.
 
 
 # Time segmentation
