@@ -8,15 +8,15 @@ Sometimes, for reasons still opaque to us, an .AVI file will not open by the Tra
 
 
 
-## Download Last version of EthoWatcher OS and the version o K-mega-codec-pack we use.
+## Download Last version of EthoWatcher OS and the version o K-mega-codec-pack tested.
 
-Go to realease page and [download the last version of EthoWatcher OS](https://github.com/EthoWatcher/ethowatcher/releases/)
+Go to realease page and [download the last version of EthoWatcher OS and k-mega-codec-pack](https://github.com/EthoWatcher/ethowatcher/releases/) and go to release page and [donwload the last version of the Concordance module](https://github.com/EthoWatcher/Reliability/releases).
 
 ![image](https://user-images.githubusercontent.com/9295313/164285706-d935c507-b4b6-46ca-a796-8b69f044e4dd.png)
 
 ## Find the last release
 
-Find the last release, click in assets and download the WinRAR archive (.rar). After download EthoWatcher OS zip and K-mega-codec-pack EXE, first install the k-mega-codec-pack in the standard way, after unpack the content of EthoWatcher OS WinRAR achieve you are ready to use.
+Find the last release, click in assets and download the WinRAR archive (.rar). After download EthoWatcher OS zip and K-mega-codec-pack EXE, first install the k-mega-codec-pack in the standard way, after unpack the content of EthoWatcher OS WinRAR achieve you are ready to use. Also, the same process if you want the Concordance module.
 
 
 
