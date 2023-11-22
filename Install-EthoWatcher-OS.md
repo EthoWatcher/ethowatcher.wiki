@@ -8,7 +8,7 @@ Sometimes, for reasons still opaque to us, an .AVI file will not open by the Tra
 
 
 
-## Download Last version of EthoWatcher OS, Concodande module and the version o K-mega-codec-pack tested.
+## Download Last version of EthoWatcher OS, Concordande module and the version o K-mega-codec-pack tested.
 
 Go to realease page and [download the last version of EthoWatcher OS and k-mega-codec-pack](https://github.com/EthoWatcher/ethowatcher/releases/) and go to release page and [donwload the last version of the Concordance module](https://github.com/EthoWatcher/Reliability/releases).
 
