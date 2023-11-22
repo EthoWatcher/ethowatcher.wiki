@@ -2,7 +2,7 @@ How to install Ethowatcher OS.
 
 ## Download K-mega-codec-pack
 
-Sometimes, for reasons still opaque to us, an .AVI file will not open by the Tracking or Ethography modules. The codec used to open the video file may be the problem. So, currently the standard of the installation of EthoWatcher are installing K-mega-codec pack. In the repositiries has the version tha works with the EthoWatcher, maybe new ones can works as well. 
+Sometimes, for reasons still opaque to us, an .AVI file will not open by the Tracking or Ethography modules. The codec used to open the video file may be the problem. So, currently the standard of the installation of EthoWatcher are installing K-mega-codec pack. In the repositiries has the version that works with the EthoWatcher, maybe new ones can works as well. 
 
 
 
