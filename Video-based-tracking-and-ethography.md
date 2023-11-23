@@ -15,7 +15,7 @@ To enter this processo go to: Ethograph and trackin tools and click in : "Video-
 
 Open a registered video to start configuring the video-based tracking and etographys tools.
 
-## Step 2 – Selecione as transcrições a serem realizadas do video selecionado. 
+## Step 2 – Select the transcriptions to be performed from the selected video.
 
 Click on the “Categoric transcription (Ethography)” button to perform only the ethography of the selected video, the “Tracking” button to perform the tracking of the animal in the scene or click on the “Ethography and Tracking” button to perform both transcriptions.
 
