@@ -10,38 +10,40 @@ You can choose to use ethographies made in EthoWatcher OS (select the tab **"Cre
 
 ## Load Ethography Button
 
-Click this button to load the desired ethography. Repeat this step to load a second ethography. Then, proceed to the Bootstrap controller.
+Click this button to load the desired ethography. Repeat this step to load a second ethography. Then, proceed to the Bootstrap Controller.
 
 ## Bootstrap Controller
 
-Use this section to adjust important parameters and optimize the time required for bootstrap analysis. Click the **“Generate Report”** button afterward.
+This section allows you to fine-tune important parameters and optimize the time required for bootstrap analysis. Click the **“Generate Report”** button afterward.
 
-## Original Matrix
+### Original Matrix
 
-Adjust this value to increase the speed in calculating the maximum AM (Agreement Matrix) of the catalog. The greater the number, the more divisions of values in the cells. Preview the result in the "Agreement Matrix."
+Adjust this value to enhance the speed of calculating the maximum Agreement Matrix (AM) of the catalog. The higher the number, the more divisions of values in the cells. Preview the result in the "Agreement Matrix."
 
 *TIP: Adjust to make values in the cells smaller without being equal to 0. Processing time is the value of each cell multiplied.*
 
-## Bootstrap Matrices
+### Bootstrap Matrices
 
-Adjust this value to increase the speed of calculating the maximum agreement matrix of the catalog during the bootstrap technique. The greater the number, the more divisions of values in the cells. Preview the result in the "Agreement Matrix."
+Fine-tune this value to accelerate the calculation of the maximum agreement matrix of the catalog during the bootstrap technique. The higher the number, the more divisions of values in the cells. Preview the result in the "Agreement Matrix."
 
-## Optimization of Prevalence and Bias Calculation
+*TIP: Adjust this value to be equal to the Original Matrix*
 
-Adjust the maximum number of combinations explored by calculating bias and prevalence by adjusting this number.
+### Optimization of Prevalence and Bias Calculation
 
-## Bootstrap Sample Size
+Adjust the maximum number of combinations explored by calculating bias and prevalence by modifying this number.
+
+### Bootstrap Sample Size
 
 Adjust the bootstrap sample size.
 
-## Threads
+### Threads
 
-Adjust the amount of processing required during bootstrap analysis for the computer. 
-**BEWARE**: the program may use 100% of the CPU and crash.
+Modify the amount of processing required during bootstrap analysis for the computer. 
+**BEWARE**: The program may use 100% of the CPU and crash.
 
-## Seed
+### Seed
 
-Set the seed used in the bootstrap data generator. This parameter is for result reproducibility.
+Set the seed used in the bootstrap data generator. The 'seed' in this context is a starting point for the random number generator. When you set a specific seed, it initializes the randomization process, and subsequent random numbers are generated based on this seed. By using the same seed value across different runs of the analysis, you ensure that the randomization process is identical each time, leading to consistent and reproducible results.
 
 ## Generate Report
 
