@@ -1,5 +1,8 @@
-The EthoWatcher OS has implemented three unusual analyses, namely **Transitional matrix**, **Time segmentation**, and build a **category-specific video segmentation**. These features provide additional functionalities for a comprehensive analysis of behavioral data.
+The EthoWatcher OS has implemented three unusual analyses, namely [**Transitional matrix**](https://github.com/EthoWatcher/ethowatcher/wiki/The-analysis-of-the-unusual/#transition-matrix), [**Time segmentation**](https://github.com/EthoWatcher/ethowatcher/wiki/The-analysis-of-the-unusual/#time-segmentation), and build a [**category-specific video segmentation**](https://github.com/EthoWatcher/ethowatcher/wiki/The-analysis-of-the-unusual/#build-a-category-specific-video-file). These features provide additional functionalities for a comprehensive analysis of behavioral data.
 
+To utilize the Transitional Matrix module or Time Segmentation module, navigate to the Data Analysis Tools tab and click on the respective Time Segmentation or Transition Matrix button. To use **category-specific video segmentation module** go to the Database managements tools and click on **Build a category-specific video file** button.
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/81423bb8-1d8a-4075-adcc-5f5bca3fb626)
 
 # Transition matrix 
 To generate a Transition Matrix, start by clicking on **"Select an Ethographic Report File"**. In case you don't have an ethographic report, please refer to [the tutorial to generate data](https://github.com/EthoWatcher/ethowatcher/wiki/Video-based-tracking-and-ethography). Upon successful selection, a matrix will be displayed in the Transitional Matrix widget.
