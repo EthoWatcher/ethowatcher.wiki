@@ -1,4 +1,4 @@
-How to install Ethowatcher OS.
+In this page has the instructions for installing Ethowatcher OS along with K-mega-codec pack and the Concordance module
 
 ## Download K-mega-codec-pack
 
