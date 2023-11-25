@@ -5,7 +5,20 @@ In this section, we present algorithms for calculating Cohen’s K and associate
 You can choose to use ethographies made in EthoWatcher OS (select the tab **"Create agreement matrix using ethography files"**) or manually insert the data of the agreement matrix (select the tab **"Enter data externally generated agreement matrix"**). 
 
 
-# Create agreement matrix using ethography files tab
+# Recomended path, create agreement matrix using ethography files tab
+
+We recommend using EthoWatcher OS for the ease of using this tool. Follow these steps:
+
+1. Use EthoWatcher OS to [registered one video file](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#register-video-files).
+2. If you already dont have one, [create a behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-a-new-behavioral-catalog-button).
+3. Produce two categorical classifications of the same registered video using the same catalog.
+
+If you prefer the blind path:
+
+1. Utilize the modules within EthoWatcher OS that [blind your video files](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#video-management-tools).
+2. Take one of the blinded videos and perform the two ethography.
+3. Afterwards, unblind the videos.
+
 ![The reliability tool](https://github.com/EthoWatcher/ethowatcher/assets/9295313/1da58d8c-9042-4b84-b4a2-13b627acb8c0)
 
 ## Load Ethography Button
@@ -80,6 +93,6 @@ To manually insert data, follow these steps:
 
 3. Update the agreement matrix with the values. When finished, click the **"Edit Agreement Matrix Values"** button.
 
-4. Use the bootstrap parameters as described in the previous sections.
+4. Adjust the bootstrap parameters as described in the previous sections.
 
-This process allows you to manually input the agreement matrix data for further analysis.
+5. Click on **Generate report agreement** to generate the XLSX report. 
