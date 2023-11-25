@@ -12,7 +12,10 @@ Moreover, the structured data organization and open data format (XML, and tabula
 
 
 ## How to start contributing.
-As open source you can access the code in this repository, any question, contributions (redaction of pages, or fixes in the software) or funded a bug report to us opening a issue [report to us opening a issue](https://github.com/EthoWatcher/ethowatcher/issues).
+
+As an open-source project, you have access to the code in this repository. If you have any questions, want to make contributions such as drafting tutorials, propose ideas of improvements, or need to report a bug, you can do so by opening an issue on our [GitHub repository](https://github.com/EthoWatcher/ethowatcher/issues).
+
+Feel free to engage with us and contribute to the improvement of EthoWatcher OS!
 
 ![image](https://user-images.githubusercontent.com/9295313/201516353-f71968b0-4bc7-404c-9a0d-e7b567ec41a1.png)
 
@@ -28,12 +31,13 @@ You can register as many videos as you want, but be careful: register the video 
 
 # Recommended path: the blinded path.
 
-After register the experimental videos, you can create a list of videos that are related and blind to yourself they ([go here for more information about the blinded path](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#video-management-tools)).
+After registering the experimental videos, consider creating a list of videos that are related and blind to yourself. For more detailed information about the blinded path and video management tools, please refer to the [EthoWatcher Wiki](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#video-management-tools).
+
+
 
 # Second step: the human classificator.
 
-After register the files of your behavioral experiment (behavioral catalog, some experimental video) you can start the Ethography (for more information go to the [lets classificate behavioral in everey selected video frames!!](https://github.com/EthoWatcher/ethowatcher/wiki/Video-based-tracking-and-ethography).
-
+After registering the files of your behavioral experiment, including the [behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-a-new-behavioral-catalog-button) and some [experimental videos](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-video-files), you can begin the Ethography process. For detailed information on classifying behavior in every selected video frame, refer to the [EthoWatcher Wiki](https://github.com/EthoWatcher/ethowatcher/wiki/Video-based-tracking-and-ethography).
 
 # Recommended path: the man who knows your difficulties can go further.
 
@@ -41,7 +45,9 @@ By utilizing our system, you can assess the reliability of your measurements. Fo
 
 This program facilitates the inference of measurement reliability through two repetitive measurements of the same registered video. Importantly, it allows you to assess reliability without depending on arbitrary rules or subjective judgments of "good" or "bad."
 
-To do that in an easy way, grab one video and produce two categorical classification. If you want to go using the blind man path, you can use the modules that blind your videos files again, take one of the videos produced, in a random way, and classificate. Afterwards, you unblind and grab the repeated Ethography measure.
+The summary (image bellow) provides information on K (Cohen’s K), P (Prevalence), B (Bias), and the K-Kmax distance for the overall catalog and individual behavioral categories obtained by the Bootstrap algorithm. Investigate further [how to make this image of your studie](https://github.com/EthoWatcher/ethowatcher/wiki/Realibility-tools).
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/69ff18ea-e95e-4679-a177-3819fa945db3)
 
 
 # Extracting kinematic and morphological behavioral transcription
