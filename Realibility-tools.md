@@ -11,7 +11,7 @@ We recommend using EthoWatcher OS for the ease of using this tool. Follow these 
 
 1. Use EthoWatcher OS to [registered one video file](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#register-video-files).
 2. If you already dont have one, [create a behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-a-new-behavioral-catalog-button).
-3. Produce two categorical classifications of the same registered video using the same catalog.
+3. [Produce two categorical classifications](https://github.com/EthoWatcher/ethowatcher/wiki/Video-based-tracking-and-ethography) of the same registered video using the same catalog.
 
 If you prefer the blind path:
 
