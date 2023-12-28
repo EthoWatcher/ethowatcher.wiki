@@ -18,7 +18,7 @@ The Database Manegements tools has the interfaces to:
 If this is your first time using EthoWatcher-OS, follow these steps:
 1. Click on the **Register a new user** button inside the **Database Management Tools** tab.
 2. Fill in the necessary information in the User Register. This information will appear in the final ethographic and tracking reports.
-3. Save the resulting file in the folder containing your video files. For more details, sees the image below, "REGISTER NEW USER."
+3. Click **save** and select a folder in your files containing your video files to save your new user [(see more how to create this folder)](https://github.com/EthoWatcher/ethowatcher/wiki#a-fantastic-tip). For more details, sees the image below, "REGISTER NEW USER."
 
 ![image](https://user-images.githubusercontent.com/9295313/201175836-c5d3f60d-9aa9-4345-b8ff-55eddafc56d0.png)
 
