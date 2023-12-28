@@ -10,16 +10,6 @@ Moreover, the structured data organization and open data format (XML, and tabula
 
 ![image](https://user-images.githubusercontent.com/9295313/201515674-bf70b607-5aa9-4b1b-97b5-46cd2a0fae11.png)
 
-
-## How to start contributing.
-
-As an open-source project, you have access to the code in this repository. If you have any questions, want to make contributions such as drafting tutorials, propose ideas of improvements, or need to report a bug, you can do so by opening an issue on our [GitHub repository](https://github.com/EthoWatcher/ethowatcher/issues).
-
-Feel free to engage with us and contribute to the improvement of EthoWatcher OS!
-
-![image](https://user-images.githubusercontent.com/9295313/201516353-f71968b0-4bc7-404c-9a0d-e7b567ec41a1.png)
-
-
 # First steps.
 
 To use the program you will need a user ( [go here to instructions to create a user](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)), this file will be use to mark every file you make. After creating a user you will need to register a new behavioral catalog ([go here to instructions to create a Behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button)). You will need to register yours experimental videos in EthoWatcher Os ([go here for more instruction of how to register a video](https://github.com/EthoWatcher/ethowatcher/wiki/Register-video-files-window)), because you will need to describe crucial information (e.g where you analise stars and end). 
@@ -64,6 +54,13 @@ The tools of Kinematic and Morphological Transcription Analysis and of etography
 
 - Segmentation of the tracking report by area. The area-segmentation algorithm separates the tracking result into different areas of interest previously recorded in the preparation tools.
 
+# How to start contributing.
+
+This is an open-source project, you have access to the code in this repository. If you have any questions, want to make contributions such as drafting tutorials, propose ideas of improvements, or need to report a bug, you can do so by opening an issue on our [GitHub repository](https://github.com/EthoWatcher/ethowatcher/issues).
+
+Feel free to engage with us and contribute to the improvement of EthoWatcher OS!
+
+![image](https://user-images.githubusercontent.com/9295313/201516353-f71968b0-4bc7-404c-9a0d-e7b567ec41a1.png)
 
 
 
