@@ -9,10 +9,14 @@ Go to realease page and [download the last version of EthoWatcher OS and k-mega-
 
 ![image1-2](https://github.com/EthoWatcher/ethowatcher/assets/9295313/fe327fe9-b2f7-411e-9d89-899202d89ad5)
 
-After download the component install the k-mega-codec-pack in the standard way (just click next button until finish), and unzip the content of EthoWatcher OS zip in the desktop folder and you are ready to [register the first your first user](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button).
+After download the component install the k-mega-codec-pack in the standard way (just click next button until finish), and unzip the content of EthoWatcher OS zip in the desktop folder, you will have a EXE program to run the ethowatcher, figure bellow. Finally, you are ready to [register the first your first user](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#if-its-your-first-time-start-here-in-register-new-user-button).
 
 
-Repeat the step to download the Concordance module.
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/5266a555-4a19-45cf-b27c-45ec4cd8c88e)
+
+
+## Concordance Module
+Repeat the step to download the Concordance module, [click here to go to the release page](https://github.com/EthoWatcher/Reliability/releases/tag/v5).
 ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/12705110-9199-45d2-affb-82c8b81b9fb0)
 
 
