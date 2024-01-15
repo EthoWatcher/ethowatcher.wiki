@@ -20,22 +20,22 @@ If this is your first time using EthoWatcher-OS, follow these steps:
 2. Fill in the necessary information in the User Register. This information will appear in the final ethographic and tracking reports.
 3. Click **save** and select a folder in your files containing your video files to save your new user [(see more how to create this folder)](https://github.com/EthoWatcher/ethowatcher/wiki#a-fantastic-tip). For more details, sees the image below, "REGISTER NEW USER."
 
-![image](https://user-images.githubusercontent.com/9295313/201175836-c5d3f60d-9aa9-4345-b8ff-55eddafc56d0.png)
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/a81dbabc-fb6d-4fc1-b524-a411af89ed40)
 
-To register a new user.
 
-### User ID field
+### Steps to register a new user
+
+
+**User ID field**
 Enter your username here
 
-### Lab Info field
+**Lab Info field**
 Identify the user lab, sector or project/experiment here. These information will be used in the reports resulting from your analyses.
  
-### Save Button
+**Save Button**
 Save the resulting file in the folder containing you video files. 
 
 ![image](https://user-images.githubusercontent.com/9295313/201176053-f60eb09a-a1d9-4df0-9230-f1982a6a6074.png)
-
-
 
 ## Load a registered user button
 
@@ -43,7 +43,12 @@ If you did the former step, load your Register by pressing this button.
 
 **Only Registered Users will be allowed to access the other EthoWatcher OS functionalities.** 
 
-![image](https://user-images.githubusercontent.com/9295313/201176759-72aeecbc-ed96-434c-bc33-16dcd59cecc5.png)
+
+**_If you did the former step, load your Register by pressing this button._** 
+**_Only Registered Users will be allowed to access your Registered Video Files_**
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/61aff291-9779-4b2e-8d34-080d843276ee)
+
 
 
 ## Register a new behavioral catalog button
@@ -74,7 +79,8 @@ If you intend to use your video to obtain categorical transcriptions (e.g., beha
 ​
 **Save/Register catalog**: After entering all the desired categories, **SAVE this catalog in the folder containing you video files. **
 
-![image](https://user-images.githubusercontent.com/9295313/201177776-8b30247f-2968-4126-9159-23acf56b4069.png)
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/30f4ecf7-48bf-4be6-94e2-0a9907b2c3c1)
+
 
 
 
