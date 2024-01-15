@@ -51,9 +51,32 @@ If you did the former step, load your Register by pressing this button.
 If you intend to use your video to obtain categorical transcriptions (e.g., behavioral categories like feeding or locomotion) follow these steps:
 
 1. Build and register your behavioral catalog by clicking the **Register a new behavioral catalog** button inside **Database Management Tools**.
-2. Save this file in the folder containing your User Register and the Registered video files. For more details, refer to the image below titled "REGISTER A NEW BEHAVIORAL CATALOG."
+2. Save this file in the folder containing your User Register and the Registered video files. For more details, see steps and refer to the image below titled "REGISTER A NEW BEHAVIORAL CATALOG."
+
+**Steps for the REGISTRATION of a catalog of behavioral categories (for ethnographic transcriptions)​**
+​
+
+**Name**: Insert the name of a behavioral category here. This name will appear in the buttons used for behavioral transcriptions, as well as in the ethographic and tracking data reports.​
+
+​
+**Code**: Insert a shortcut for this behavioral category here.  ​
+​**Caution: this shortcut must have ONLY ONE LETTER (a-z).**
+​
+
+**Description**: Insert a description or operational definition for the behavioral category here, in terms of its morphology kinematics, indicating the criteria to start and the recording of this category. ​
+​
+
+**Add to catalog**: Click this button to add this behavioral category, its code and its description to your catalog, Name and code will appear here.​
+
+​
+**Deleted select item**: Then insert the next category, repeat these steps. and so on. You can delete an item, by selecting it in this list and clicking here.​
+
+​
+**Save/Register catalog**: After entering all the desired categories, **SAVE this catalog in the folder containing you video files. **
 
 ![image](https://user-images.githubusercontent.com/9295313/201177776-8b30247f-2968-4126-9159-23acf56b4069.png)
+
+
 
 
 ## Register video files
