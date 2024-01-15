@@ -20,14 +20,13 @@ Tab used to load and check video infos.
 
 **2) the procedures for blinding the observer to video ID** (both in the file name and for identifiers within the video frames (like claquettes of filmed ID), then **select the appropriated box here.​**
 
-**​Step 4** - procced to the CALIBRATION window, by clicking here 
+**​Step 4** - procced to the CALIBRATION window, by clicking **Next step** 
 
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/3adf531d-adc6-4eee-acaa-3c19238a579d)
 
-![image](https://user-images.githubusercontent.com/9295313/201180027-1e77638f-e6a9-4ec1-9606-142f4dd780a7.png)
 
 ## Spooky
-![image](https://user-images.githubusercontent.com/9295313/201180607-8bf6b506-5420-4886-9c20-2231eb16d5d6.png)
-
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/b7959d5f-9b90-4725-89f4-50e21c0a5d18)
 
 If you encounter issues opening the video file, it may be due to the codec used. Please try resolving this by downloading and installing the XVID codec from [www.xvid.org/download](www.xvid.org/download). After installation, attempt to open the file again.
 
@@ -43,25 +42,57 @@ Try opening this newly saved file with EthoWatcher and let me know if it resolve
 
 # CALIBRATING a video for REGISTRATION 
 
-![image](https://user-images.githubusercontent.com/9295313/201181336-b92b8973-6314-417b-aecf-a7d925b70946.png)
+**CALIBRATING a video for REGISTRATION: ​**
+
+**Step 1 -  Selecting frames to hide from the observer​**
+
+Advance the video to a frame that leaves behind all scenes that might allow identification of the animal or its treatment (e.g., filmed ID boards or notes), and then press this button. When this file is now used for an ethography (a categorical transcription), these frames will be hidden from the observer.​
+
+**Step 2 - Defining the extraction patterns of the animal to be tracked: ​**
+
+forward the video to a frame that does NOT contain the animal, and that only shows the sling of the arena. ​
+And then click **Select backgraund frame.**​
+
+-**​Select the “false” background color, then**
+
+-**Select a Subtraction threshold by dragging this dial​**
+
+-**Select an Erosion level​**
+
+**TIP:**  you can (and should) do these adjustments while playing the video, to better control for the consequences of a given combination of Subtraction threshold and Erosion level on the animal’s shape​.
+
+**Step 3 and 4 - Defining the first and last frames to be shown to the observer and analyzed by the tracking algorithms**
+
+-forward the video to a frame where you want to **START** the transcription and the tracking. And then click **Select the last frame for the analysis.​**
+-forward the video to a frame where you want to **END** the transcription and the tracking. ​
+
+**Step 5 -** And then Click **Next step** to procced to define the scale and following steps.
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/57228656-27be-4d21-a001-d3da0afe8845)
+
 
 ## Setting background color visualization
 
-![image](https://user-images.githubusercontent.com/9295313/201182282-fd690b71-e45b-4c3e-a212-f329f36dfad8.png)
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/472b0596-3ad5-4143-bb9f-7eb29360c5cd)
 
 ## Controls for video exhibition
-![image](https://user-images.githubusercontent.com/9295313/201184074-ae6f56b5-5c03-4442-9bde-bfb996944209.png)
 
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/1031cf59-cb9a-41e2-9234-4361f62cbcf8)
 
 
 # Setup scale
 
-![image](https://user-images.githubusercontent.com/9295313/201535736-91dcc010-85bb-4cb4-a74c-a1fb40d3eec5.png)
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/adbc6fd6-c4fb-4c0b-82a7-0484eb968b91)
 
 
 # Noise treatment I: The Mobile Virutal Camera
 
-![image](https://user-images.githubusercontent.com/9295313/201537728-a91784a5-a109-44e4-b36e-49009b1d9af8.png)
+If the floor of the arena contains patches of color like that of the object of interest, EthoWatcher tracking algorithm can be  confused and includes this patch in the tracking. So, it is advisable to keep the background as homogeneous in color, and as different of your subject  as possible.​
+
+**The Mobile Virtual Camera** tool can help in these situations, by excluding objects that are larger than the animal at a given frame (e.g., the sum of a rat + a white patch of light nearby).
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/d75f7286-85f2-49c0-bec8-36b056d88c09)
+
 
 ## Note
 
@@ -90,16 +121,24 @@ To estimate this threshold, we recommend the following steps:
 
 ### When you find this information
 
-![image](https://user-images.githubusercontent.com/9295313/201538004-4f0eb430-8286-4763-9394-7421738f81ae.png)
+Any detected displacement that is equal to or less than the intrinsic noise will automatically be marked in the report, and each occurrence of this event will be flagged in a special column of the tracking report​
+
+Ok, we also think this is a rather crude solution, and we're sure it can be improved a lot. And that's why this version of Ethowatcher is open source and is in a collaborative development environment. Let's collaborate and improve this!​
+
+​
+**Note: you can proceed the registration of the file without using any of these noise treatments**
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/d1c7783b-e043-4407-b158-c4de3886d731)
+
 
 # Setting the Areas of Interest
 
-![image](https://user-images.githubusercontent.com/9295313/201538106-6bad5a9c-baf1-4d50-8e7a-623c0dfcdef1.png)
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/4cbb28ef-bc77-4971-a8f8-a6e5eb48c5df)
 
 
-## Warning!!
+# Warning!!
 
-If the mobile camera algorithm has been selected, an undesired effect may occur if 1) the initial frame of the analysis is with the animal outside the mobile camera area and the selected area, causing the animal to never be located.
+**If the mobile camera algorithm has been selected, an undesired effect may occur if 1) the initial frame of the analysis is with the animal outside the mobile camera area and the selected area, causing the animal to never be located.**
 
 
 # Identification
