@@ -165,7 +165,7 @@ Ok, we also think this is a rather crude solution, and we're sure it can be impr
 
 Data for the total area will be reported anyway. ​
 
-**​Select (in Area Name box”) and delete areas you want to erase​**
+**​Select (in Area Name box) and delete areas you want to erase​**
 
 After entering all the desired subareas into the arena, click **Next**
 
