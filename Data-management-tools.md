@@ -39,7 +39,8 @@ Save the resulting file in the folder containing you video files.
 
 ## Load a registered user button
 
-If you did the former step, load your Register by pressing this button. Only Registered Users will be allowed to access the other EthoWatcher OS functionalities. 
+If you did the former step, load your Register by pressing this button. 
+**Only Registered Users will be allowed to access the other EthoWatcher OS functionalities.** 
 
 ![image](https://user-images.githubusercontent.com/9295313/201176759-72aeecbc-ed96-434c-bc33-16dcd59cecc5.png)
 
