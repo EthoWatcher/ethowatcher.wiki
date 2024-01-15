@@ -42,8 +42,6 @@ Try opening this newly saved file with EthoWatcher and let me know if it resolve
 
 # CALIBRATING a video for REGISTRATION 
 
-**CALIBRATING a video for REGISTRATION: ​**
-
 **Step 1 -  Selecting frames to hide from the observer​**
 
 Advance the video to a frame that leaves behind all scenes that might allow identification of the animal or its treatment (e.g., filmed ID boards or notes), and then press this button. When this file is now used for an ethography (a categorical transcription), these frames will be hidden from the observer.​
@@ -82,6 +80,20 @@ And then click **Select backgraund frame.**​
 
 # Setup scale
 
+**Step 1:** Drag and place the blue and red triangles at points in the image with a known distance and enter this distance in the box (step 1). ​
+
+Set this distance 
+
+
+Save this scale
+
+​
+**Step 2:** Indicate in the checkbox if you:​
+
+​1 - want to use some of the available noise reduction tools and​
+
+​2 - want to draw special areas over the arena, for which you want to have exclusive tracking reports​
+
 ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/adbc6fd6-c4fb-4c0b-82a7-0484eb968b91)
 
 
@@ -90,6 +102,13 @@ And then click **Select backgraund frame.**​
 If the floor of the arena contains patches of color like that of the object of interest, EthoWatcher tracking algorithm can be  confused and includes this patch in the tracking. So, it is advisable to keep the background as homogeneous in color, and as different of your subject  as possible.​
 
 **The Mobile Virtual Camera** tool can help in these situations, by excluding objects that are larger than the animal at a given frame (e.g., the sum of a rat + a white patch of light nearby).
+
+**Step 1:** Select the Mobile Virtual Camera box and drag the triangles that will appear to points that defines the maximum length of the animal.​
+
+**Step 2:** Click on “Next”  and a **green** box will appear. Place the green square over the animal´s image, and then “confirm”​
+
+**Note: you can proceed with the registration of the file without using any of these noise treatments. **
+
 
 ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/d75f7286-85f2-49c0-bec8-36b056d88c09)
 
@@ -133,7 +152,25 @@ Ok, we also think this is a rather crude solution, and we're sure it can be impr
 
 # Setting the Areas of Interest
 
-![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/4cbb28ef-bc77-4971-a8f8-a6e5eb48c5df)
+
+**Step 1:** Select the shape of the area you want into the arena (For now only circles and rectangles), by checking the box ​
+
+**Step 2:** Click on the **“Add area”** and edit the name of this area in the **“area name”** panel (just click on the name. The desired shape will appear in the right superior corner of the video image. ​
+
+**Step 3:** Click over the shape and drag it to the center of the image. ​
+
+**Step 4:** Adjust the shape by writing its desired dimensions (radius, height, width) in the boxes at the “size” panel.  Again, click and drag the shape to the desired position in the arena.​
+
+**Repeat these steps to place the areas you want to be processed independently** 
+
+Data for the total area will be reported anyway. ​
+
+**​Select (in Area Name box”) and delete areas you want to erase​**
+
+After entering all the desired subareas into the arena, click **Next**
+
+![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/7a30fbc6-e993-42cd-83c2-aeac9e79fc80)
+
 
 
 # Warning!!
