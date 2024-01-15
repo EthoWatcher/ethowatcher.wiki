@@ -5,6 +5,24 @@ This section provides a tutorial on registering video files for the animal behav
 ## Video file info
 
 Tab used to load and check video infos.
+
+**Opening a video file for REGISTRATION​**
+
+**Step 1**  - Click here to open a video file to register. **TIP: Maintain all the video files of an experiment or project grouped in a single folder, to facilitate its location.​**
+
+​**Step 2**  - First frame is shown : press Play or navigate to check video progress. Check the information or metadata of the selected video file in these fields. If these metadata appears nonsensical so…(*) **spooky moment alert 1)**  ​
+
+​**Step 3** – If you will use this video **only for ethographic transcriptions** using your registered  behavioral catalog, go to step 4. ​
+
+​If you want **to use this video file with** ​
+
+**1) the tracking and morphologic/kinematic attribute extraction algorithms, and or​**
+
+**2) the procedures for blinding the observer to video ID** (both in the file name and for identifiers within the video frames (like claquettes of filmed ID), then **select the appropriated box here.​**
+
+**​Step 4** - procced to the CALIBRATION window, by clicking here 
+
+
 ![image](https://user-images.githubusercontent.com/9295313/201180027-1e77638f-e6a9-4ec1-9606-142f4dd780a7.png)
 
 ## Spooky
