@@ -5,7 +5,7 @@ Perform tracking (extraction of kinematic and morphological variables) and/or tr
 To enter this processo go to: Ethograph and trackin tools and click in : "Video-based tracking and ethography" button.
 
 
-![image](https://user-images.githubusercontent.com/9295313/201538430-1e45b363-f8f5-40a2-9465-f3e45982286b.png)
+![IMAGEM7](https://github.com/EthoWatcher/ethowatcher/assets/9295313/862eba13-606a-4522-80d2-3f8445dcdd75)
 
 # Configuring the Video-based tracking and ethography
 ![image](https://user-images.githubusercontent.com/9295313/201538522-c4b9f84d-7068-4b79-9101-77a75a5a793e.png)
