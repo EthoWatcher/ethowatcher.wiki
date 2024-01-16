@@ -6,11 +6,11 @@ This section provides a tutorial on registering video files for the animal behav
 
 Tab used to load and check video infos.
 
-**Opening a video file for REGISTRATION​**
+Steps to **Opening a video file for REGISTRATION​** (see image below)
 
-**Step 1**  - Click here to open a video file to register. **TIP: Maintain all the video files of an experiment or project grouped in a single folder, to facilitate its location.​**
+**Step 1**  - Click in **Load video** to open a video file to register. **TIP: Maintain all the video files of an experiment or project grouped in a single folder, to facilitate its location.​**
 
-​**Step 2**  - First frame is shown : press Play or navigate to check video progress. Check the information or metadata of the selected video file in these fields. If these metadata appears nonsensical so…(*) **spooky moment alert 1)**  ​
+​**Step 2**  - First frame is shown: press Play or navigate to check video progress. Check the information or metadata of the selected video file in these fields. If these metadata appears nonsensical so…(*) **spooky moment alert 1)**  ​
 
 ​**Step 3** – If you will use this video **only for ethographic transcriptions** using your registered  behavioral catalog, go to step 4. ​
 
@@ -22,7 +22,8 @@ Tab used to load and check video infos.
 
 **​Step 4** - procced to the CALIBRATION window, by clicking **Next step** 
 
-![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/3adf531d-adc6-4eee-acaa-3c19238a579d)
+![image1](https://github.com/EthoWatcher/ethowatcher/assets/9295313/43cef519-a455-42a9-8939-f170a9d1a2ee)
+
 
 
 ## Spooky
@@ -41,6 +42,8 @@ Try opening this newly saved file with EthoWatcher and let me know if it resolve
 
 
 # CALIBRATING a video for REGISTRATION 
+
+Steps to **CALIBRATING a video for REGISTRATION** (see image below)
 
 **Step 1 -  Selecting frames to hide from the observer​**
 
@@ -66,7 +69,8 @@ And then click **Select backgraund frame.**​
 
 **Step 5 -** And then Click **Next step** to procced to define the scale and following steps.
 
-![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/57228656-27be-4d21-a001-d3da0afe8845)
+![imagem2](https://github.com/EthoWatcher/ethowatcher/assets/9295313/a178b77f-f2d0-48cf-8f72-a63013aa9740)
+
 
 
 ## Setting background color visualization
@@ -79,6 +83,9 @@ And then click **Select backgraund frame.**​
 
 
 # Setup scale
+
+Steps to **Callibration Scale** (see image below)
+
 
 **Step 1:** Drag and place the blue and red triangles at points in the image with a known distance and enter this distance in the box (step 1). ​
 
@@ -94,14 +101,21 @@ Save this scale
 
 ​2 - want to draw special areas over the arena, for which you want to have exclusive tracking reports​
 
-![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/adbc6fd6-c4fb-4c0b-82a7-0484eb968b91)
+
+![image4](https://github.com/EthoWatcher/ethowatcher/assets/9295313/fe3794ac-3e5f-4999-903d-44915965a82c)
+
 
 
 # Noise treatment I: The Mobile Virutal Camera
 
+
 If the floor of the arena contains patches of color like that of the object of interest, EthoWatcher tracking algorithm can be  confused and includes this patch in the tracking. So, it is advisable to keep the background as homogeneous in color, and as different of your subject  as possible.​
 
 **The Mobile Virtual Camera** tool can help in these situations, by excluding objects that are larger than the animal at a given frame (e.g., the sum of a rat + a white patch of light nearby).
+
+
+Steps to Noise treatament​ (see image below)
+
 
 **Step 1:** Select the Mobile Virtual Camera box and drag the triangles that will appear to points that defines the maximum length of the animal.​
 
@@ -109,8 +123,8 @@ If the floor of the arena contains patches of color like that of the object of i
 
 **Note: you can proceed with the registration of the file without using any of these noise treatments. **
 
+![imagem5](https://github.com/EthoWatcher/ethowatcher/assets/9295313/110946f7-ca41-49b0-821e-320da8f6b19a)
 
-![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/d75f7286-85f2-49c0-bec8-36b056d88c09)
 
 
 ## Note
@@ -152,6 +166,7 @@ Ok, we also think this is a rather crude solution, and we're sure it can be impr
 
 # Setting the Areas of Interest
 
+Steps to **Setting the Areas of Interest**​ (see image below)
 
 **Step 1:** Select the shape of the area you want into the arena (For now only circles and rectangles), by checking the box ​
 
@@ -169,7 +184,8 @@ Data for the total area will be reported anyway. ​
 
 After entering all the desired subareas into the arena, click **Next**
 
-![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/7a30fbc6-e993-42cd-83c2-aeac9e79fc80)
+![imagem6](https://github.com/EthoWatcher/ethowatcher/assets/9295313/3e499bbe-22a3-4204-8e8c-8ca2d3df2566)
+
 
 
 
