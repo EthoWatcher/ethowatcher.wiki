@@ -1,23 +1,23 @@
 # Reliability tools
 
-In this section, we present algorithms for calculating Cohen’s K and associated measures (Kmax, Prevalence or P, and Bias or B) of behavioral ratings. These tools are designed to estimate and evaluate inter- and intra-observer (HO) reliability. The software employs the bootstrap technique to infer these parameters to the population and calculate 95% confidence intervals for the metrics. The development of this tools was moved to another repositorie ([go download the most updated Reliability tool](https://github.com/EthoWatcher/Reliability)).
+In this section, we present algorithms for calculating Cohen’s K and associated measures (Kmax, Prevalence or P, and Bias or B) of behavioral ratings. These tools are designed to estimate and evaluate inter- and intra-observer (HO) reliability. The software employs the bootstrap technique to infer these parameters to the population and calculate 95% confidence intervals for the metrics. The development of these tools was moved to another repository ([go download the most updated Reliability tool](https://github.com/EthoWatcher/Reliability)).
 
-You can choose to use ethographies made in EthoWatcher OS (select the tab **"Create agreement matrix using ethography files"**) or manually insert the data of the agreement matrix (select the tab **"Enter data externally generated agreement matrix"**). 
+You can choose to use ethographies made in EthoWatcher OS (select the tab **“Create agreement matrix using ethography files”**) or manually insert the data of the agreement matrix (select the tab **“Enter data of externally generated agreement matrix”**). 
 
 
-# Recomended path, create agreement matrix using ethography files tab
+# Recommended path, create agreement matrix using ethography files tab
 
 We recommend using EthoWatcher OS for the ease of using this tool. Follow these steps:
 
 1. Use EthoWatcher OS to [registered one video file](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#register-video-files).
-2. If you already dont have one, [create a behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-a-new-behavioral-catalog-button).
+2. If you already don't have one, [create a behavioral catalog](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools/#register-a-new-behavioral-catalog-button).
 3. [Produce two categorical classifications](https://github.com/EthoWatcher/ethowatcher/wiki/Video-based-tracking-and-ethography) of the same registered video using the same catalog.
 
 If you prefer the blind path:
 
 1. Utilize the modules within EthoWatcher OS that [blind your video files](https://github.com/EthoWatcher/ethowatcher/wiki/Data-management-tools#video-management-tools).
 2. Take one of the blinded videos and perform the two ethography.
-3. Afterwards, unblind the videos.
+3. Afterward, unblind the videos.
 
 ![The reliability tool](https://github.com/EthoWatcher/ethowatcher/assets/9295313/1da58d8c-9042-4b84-b4a2-13b627acb8c0)
 
@@ -31,13 +31,13 @@ This section allows you to fine-tune important parameters and optimize the time 
 
 ### Original Matrix
 
-Adjust this value to enhance the speed of calculating the maximum Agreement Matrix (AM) of the catalog. The higher the number, the more divisions of values in the cells. Preview the result in the "Agreement Matrix."
+Adjust this value to enhance the speed of calculating the maximum Agreement Matrix (AM) of the catalog. The higher the number, the more divisions of values in the cells. Preview the result in the “Agreement Matrix.”
 
 *TIP: Adjust to make values in the cells smaller without being equal to 0. Processing time is the value of each cell multiplied.*
 
 ### Bootstrap Matrices
 
-Fine-tune this value to accelerate the calculation of the maximum agreement matrix of the catalog during the bootstrap technique. The higher the number, the more divisions of values in the cells. Preview the result in the "Agreement Matrix."
+Fine-tune this value to accelerate the calculation of the maximum agreement matrix of the catalog during the bootstrap technique. The higher the number, the more divisions of values in the cells. Preview the result in the “Agreement Matrix.”
 
 *TIP: Adjust this value to be equal to the Original Matrix*
 
@@ -62,9 +62,9 @@ Set the seed used in the bootstrap data generator. The 'seed' in this context is
 
 Click this button to execute the agreement analysis routines for the uploaded ethography and generate a report with the results. The report includes a graphical output summarizing the findings (see figure below).
 
-The summary provides information on K (Cohen’s K), P (Prevalence), B (Bias), and the K-Kmax distance for the overall catalog and individual behavioral categories obtained by the Bootstrap algorithm. The average K values are represented by black vertical bars, and their respective confidence intervals by black horizontal bars. The Kmax averages are depicted with red vertical lines and their confidence intervals with red horizontal lines. The value 'd' represents Cohen's d between Kmax and K in standard deviations. (*) indicates that K and Kmax are significantly different (p<0.05; according to [1][2]).
+The summary provides information on K (Cohen’s K), P (Prevalence), B (Bias), and the K-Kmax distance for the overall catalog and individual behavioral categories obtained by the Bootstrap algorithm. The average K values are represented by black vertical bars, and their respective confidence intervals by black horizontal bars. The Kmax averages are depicted with red vertical lines and their confidence intervals with red horizontal lines. The value 'd' represents Cohen's d between Kmax and K in standard deviations. (*) Indicates that K and Kmax are significantly different (p<0.05; according to [1][2]).
 
-The grey rectangles in this graph indicate the K levels according to the benchmark of [3]: P indicates K<0 (poor agreement), S for K of 0.01-0.2 (slight agreement); F for K of 0.21-0.4 (fair agreement); M for K of 0.41-0.6 (moderate agreement); S for K of 0.61-0.80 (substantial agreement); A for K of 0.81-1 (almost perfect agreement).
+The gray rectangles in this graph indicate the K levels according to the benchmark of [3]: P indicates K<0 (poor agreement), S for K of 0.01-0.2 (slight agreement); F for K of 0.21-0.4 (fair agreement); M for K of 0.41-0.6 (moderate agreement); S for K of 0.61-0.80 (substantial agreement); A for K of 0.81-1 (almost perfect agreement).
 
 In the B graph, the average bias (or B) of the BS replicas values (black vertical bars) and their respective confidence intervals (black horizontal bars) are represented. In the P graph, the average prevalence (or P) of the BS replicas values (black vertical bars) and their respective confidence intervals (black horizontal bars) are represented.
 
@@ -77,21 +77,21 @@ In the B graph, the average bias (or B) of the BS replicas values (black vertica
 
 
 
-## Video in portuguese
-Video explain how the tools works in portuguese:
+## Video in Portuguese
+Video explaning how the tools work in Portuguese:
 
 [![image](https://user-images.githubusercontent.com/9295313/201522626-c199e29b-b4a3-445a-80a1-79e1b417e9d6.png)](https://www.youtube.com/watch?v=fo-zYIRSzPg&ab_channel=SimplificandoTech)
 
 # Enter data externally generated agreement matrix
 To manually insert data, follow these steps:
 
-1. Insert the category names in the **"Enter Category name"** field. For each category, click **"Add new category."**
+1. Insert the category names in the **“Enter Category name”** field. For each category, click **“Add new category.”**
 
    ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/1e093b8c-70a7-40e5-a056-c02d2f74d9d2)
 
-2. Once you have entered all category names, click on **"Enter Values of the Agreement Matrix Table."**
+2. Once you have entered all category names, click on **“Enter Values of the Agreement Matrix Table.”**
 
-3. Update the agreement matrix with the values. When finished, click the **"Edit Agreement Matrix Values"** button.
+3. Update the agreement matrix with the values. When finished, click the **“Edit Agreement Matrix Values”** button.
 
 4. Adjust the bootstrap parameters as described in the previous sections.
 
