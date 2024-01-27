@@ -4,23 +4,23 @@ This section provides a tutorial on registering video files for the animal behav
 
 ## Video file info
 
-Tab used to load and check video infos.
+Tab used to load and check video information.
 
 Steps to **Opening a video file for REGISTRATION​** (see image below)
 
-**Step 1**  - Click in **Load video** to open a video file to register. **TIP: Maintain all the video files of an experiment or project grouped in a single folder, to facilitate its location.​**
+**Step 1**  - Click on **Load video** to open a video file to register. **TIP: Maintain all the video files of an experiment or project grouped in a single folder, to facilitate its location.​**
 
-​**Step 2**  - First frame is shown: press Play or navigate to check video progress. Check the information or metadata of the selected video file in these fields. If these metadata appears nonsensical so…(*) **spooky moment alert 1)**  ​
+​**Step 2**  - First frame is shown: press Play or navigate to check video progress. Check the information or metadata of the selected video file in these fields. If this metadata appears nonsensical, so…(*) **spooky moment alert 1**  ​
 
 ​**Step 3** – If you will use this video **only for ethographic transcriptions** using your registered  behavioral catalog, go to step 4. ​
 
-​If you want **to use this video file with** ​
+​If you want **to use this video file with**: ​
 
-**1) the tracking and morphologic/kinematic attribute extraction algorithms, and or​**
+**1) the tracking and morphologic/kinematic attribute extraction algorithms, and/or​**
 
 **2) the procedures for blinding the observer to video ID** (both in the file name and for identifiers within the video frames (like claquettes of filmed ID), then **select the appropriated box here.​**
 
-**​Step 4** - procced to the CALIBRATION window, by clicking **Next step** 
+**​Step 4** - proceed to the CALIBRATION window, by clicking **Next step** 
 
 ![image1](https://github.com/EthoWatcher/ethowatcher/assets/9295313/43cef519-a455-42a9-8939-f170a9d1a2ee)
 
@@ -33,8 +33,8 @@ If you encounter issues opening the video file, it may be due to the codec used.
 
 If the issue persists, follow these steps:
 
-1. Open your video file using the software [VirtualDub](http://www.virtualdub.org/) by navigating to File > Open video file.
-2. Go to Video > Compression and select the XVID Mpeg 4 codec.
+1. Open your video file using the software [Virtual Dub](http://www.virtualdub.org/) by navigating to File > Open video file.
+2. Go to Video > Compression and select the XVID MPEG 4 codec.
 3. Proceed to File > Save as AVI, and save the video file with a different name.
 
 Try opening this newly saved file with EthoWatcher and let me know if it resolves the issue. If the problem persists, please open an issue. We may have a custom Python tool available to help you set your video in the correct format.
@@ -45,14 +45,14 @@ Try opening this newly saved file with EthoWatcher and let me know if it resolve
 
 Steps to **CALIBRATING a video for REGISTRATION** (see image below)
 
-**Step 1 -  Selecting frames to hide from the observer​**
+**Step 1 - Selecting frames to hide from the observer​**
 
 Advance the video to a frame that leaves behind all scenes that might allow identification of the animal or its treatment (e.g., filmed ID boards or notes), and then press this button. When this file is now used for an ethography (a categorical transcription), these frames will be hidden from the observer.​
 
 **Step 2 - Defining the extraction patterns of the animal to be tracked: ​**
 
-forward the video to a frame that does NOT contain the animal, and that only shows the sling of the arena. ​
-And then click **Select backgraund frame.**​
+Forward the video to a frame that does NOT contain the animal, and that only shows the sling of the arena. ​
+And then click **Select background frame.**​
 
 -**​Select the “false” background color, then**
 
@@ -65,9 +65,9 @@ And then click **Select backgraund frame.**​
 **Step 3 and 4 - Defining the first and last frames to be shown to the observer and analyzed by the tracking algorithms**
 
 -forward the video to a frame where you want to **START** the transcription and the tracking. And then click **Select the last frame for the analysis.​**
--forward the video to a frame where you want to **END** the transcription and the tracking. ​
+-forward the video to a frame where you would like to **END** the transcription and the tracking. ​
 
-**Step 5 -** And then Click **Next step** to procced to define the scale and following steps.
+**Step 5 -** And then Click **Next step** to proceed to define the scale and following steps.
 
 ![imagem2](https://github.com/EthoWatcher/ethowatcher/assets/9295313/a178b77f-f2d0-48cf-8f72-a63013aa9740)
 
@@ -84,10 +84,10 @@ And then click **Select backgraund frame.**​
 
 # Setup scale
 
-Steps to **Callibration Scale** (see image below)
+Steps to **Calibration Scale** (see image below)
 
 
-**Step 1:** Drag and place the blue and red triangles at points in the image with a known distance and enter this distance in the box (step 1). ​
+**Step 1:** Drag and place the blue and red triangles at points in the image with a known distance, and enter this distance in the box (step 1). ​
 
 Set this distance 
 
@@ -97,7 +97,7 @@ Save this scale
 ​
 **Step 2:** Indicate in the checkbox if you:​
 
-​1 - want to use some of the available noise reduction tools and​
+​1 - want to use some available noise reduction tools and​
 
 ​2 - want to draw special areas over the arena, for which you want to have exclusive tracking reports​
 
@@ -106,20 +106,20 @@ Save this scale
 
 
 
-# Noise treatment I: The Mobile Virutal Camera
+# Noise treatment I: The Mobile Virtual Camera
 
 
-If the floor of the arena contains patches of color like that of the object of interest, EthoWatcher tracking algorithm can be  confused and includes this patch in the tracking. So, it is advisable to keep the background as homogeneous in color, and as different of your subject  as possible.​
+If the floor of the arena contains patches of color like that of the object of interest, EthoWatcher tracking algorithm can be confused and includes this patch in the tracking. So, it is advisable to keep the background as homogeneous, and as different from your subject as possible.​
 
-**The Mobile Virtual Camera** tool can help in these situations, by excluding objects that are larger than the animal at a given frame (e.g., the sum of a rat + a white patch of light nearby).
-
-
-Steps to Noise treatament​ (see image below)
+**The Mobile Virtual Camera** tool can help in these situations, by excluding objects that are larger than the animal in a given frame (e.g., the sum of a rat + a white patch of light nearby).
 
 
-**Step 1:** Select the Mobile Virtual Camera box and drag the triangles that will appear to points that defines the maximum length of the animal.​
+Steps to Noise treatment (see image below)
 
-**Step 2:** Click on “Next”  and a **green** box will appear. Place the green square over the animal´s image, and then “confirm”​
+
+**Step 1:** Select the Mobile Virtual Camera box and drag the triangles that will appear to points that define the maximum length of the animal.​
+
+**Step 2:** Click on “Next”  and a **green** box will appear. Place the green square over the animal's image, and then “confirm”.
 
 **Note: you can proceed with the registration of the file without using any of these noise treatments. **
 
@@ -129,7 +129,7 @@ Steps to Noise treatament​ (see image below)
 
 ## Note
 
-The mobile virtual camera limits the image processing only to the area selected by the established rectangle, the position of the rectangle is adjusted according to the movement of the animal's centroid, so it is important to correctly position the rectangle on top of the animal.
+The mobile virtual camera limits the image processing only to the area selected by the established rectangle. The position of the rectangle is adjusted according to the movement of the animal's centroid, so it is important to correctly position the rectangle on top of the animal.
 
 ## Warning!!!!
 
@@ -138,7 +138,7 @@ The mobile virtual camera limits the image processing only to the area selected 
 
 # Noise treatment II: The intrinsic noise
 
-An apparently immobile object in a video sequence can be perceived as exhibiting subtle movements by tracking algorithms. This phenomenon arises from a combination of footage artifacts and minor fluctuations in lighting, causing color variations in the animal's edge pixels. Consequently, this alters the object's centroid and accumulates as detected movement in the video. To address this motion artifact, the "Intrinsic noise" tool is available, utilizing a specified "noise" value as a threshold to distinguish it from "real" motion.
+An apparently immobile object in a video sequence can be perceived as exhibiting subtle movements by tracking algorithms. This phenomenon arises from a combination of footage artifacts and minor fluctuations in lighting, causing color variations in the animal's edge pixels. Consequently, this alters the object's centroid and accumulates as detected movement in the video. To address this motion artifact, the “Intrinsic noise” tool is available, utilizing a specified “noise” value as a threshold to distinguish it from “real” motion.
 
 To estimate this threshold, we recommend the following steps:
 
@@ -159,7 +159,7 @@ Any detected displacement that is equal to or less than the intrinsic noise will
 Ok, we also think this is a rather crude solution, and we're sure it can be improved a lot. And that's why this version of Ethowatcher is open source and is in a collaborative development environment. Let's collaborate and improve this!​
 
 ​
-**Note: you can proceed the registration of the file without using any of these noise treatments**
+**Note: you can proceed with the registration of the file without using any of these noise treatments**
 
 ![image](https://github.com/EthoWatcher/ethowatcher/assets/9295313/d1c7783b-e043-4407-b158-c4de3886d731)
 
@@ -180,7 +180,7 @@ Steps to **Setting the Areas of Interest**​ (see image below)
 
 Data for the total area will be reported anyway. ​
 
-**​Select (in Area Name box) and delete areas you want to erase​**
+**​Select (in the Area Name box) and delete areas you would like to erase​**
 
 After entering all the desired subareas into the arena, click **Next**
 
@@ -198,7 +198,7 @@ After entering all the desired subareas into the arena, click **Next**
 
 Indicate here some information on the experiment, session, etc., that will appear in the ethographic and tracking reports
 
-After entering all the desired information , SAVE video register in the folder containing you video files. 
+After entering all the desired information , SAVE video register in the folder containing your video files. 
 ![image](https://user-images.githubusercontent.com/9295313/201538222-ce45f2ac-2373-4d54-88c0-a17bebc60caa.png)
 
 
